@@ -22,7 +22,7 @@ We are looking for passionate and creative people who want to help bring this pr
 
 ## 🌐 Preview
 
-To preview the sketches, open the [Gallery](https://your-github-username.github.io/your-repo-name) (hosted on GitHub Pages).
+To preview the sketches, open the [Gallery](https://msg-developer.github.io/book-preview/) (hosted on GitHub Pages).
 
 ---
 
